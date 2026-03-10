@@ -4,7 +4,7 @@ import html
 import re
 
 # ====== 入力ファイル（同じフォルダに置く）======
-INPUT = r"data\AI for Science「チャレンジ型」公募に向けたアンケート調査　　　　　(1-261).xlsx"
+INPUT = Path("data") / "AI for Science「チャレンジ型」公募に向けたアンケート調査　　　　　(1-261).xlsx"
 
 # ====== 出力先 ======
 OUTDIR = Path("site")
